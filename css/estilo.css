@@ -522,7 +522,7 @@ video.visivel { visibility: visible; }
   --lado: 0px;
   position: relative;
   display: block;
-  height: calc(var(--altura) + 10px);
+  height: calc(var(--altura) + 10px + var(--mais, 0px));
   margin-top: -10px;
   overflow: hidden;
   background: var(--vidro);
@@ -608,20 +608,21 @@ video.visivel { visibility: visible; }
   background: var(--desenho-poste) 0 0 / 8px 16px;
 }
 
-/* Ideia de app: cantos redondos */
-.fachada-app {
-  --altura: 324px;
-  --fundo: #3FCFA2;
-  --letra: #12294F;
-  --vidro: #F4F8FB;
-}
-.fachada-app .letreiro { border-radius: 18px 18px 0 0; }
-
 .rua-legenda {
   max-width: none;
   margin-top: 12px;
   font-size: 16px;
   line-height: 1.45;
+}
+
+/* Com quatro fachadas, a rua inteira cabe no tablet sem arrastar */
+@media (min-width: 768px) {
+  .rua li:first-child:nth-last-child(4),
+  .rua li:first-child:nth-last-child(4) ~ li {
+    flex: 1 1 0;
+    width: auto;
+    min-width: 0;
+  }
 }
 
 @media (min-width: 1080px) {
@@ -637,9 +638,14 @@ video.visivel { visibility: visible; }
     width: auto;
     min-width: 0;
   }
-  /* Se a rua tiver cinco fachadas em vez de seis, elas ficam mais largas */
+  /* A largura de cada fachada muda com a quantidade delas na rua */
   .rua li:first-child:nth-last-child(5),
   .rua li:first-child:nth-last-child(5) ~ li { flex-basis: 224px; }
+  .rua li:first-child:nth-last-child(4),
+  .rua li:first-child:nth-last-child(4) ~ li {
+    --mais: 28px;               /* mais largas e mais altas, na mesma proporção */
+    flex: 0 1 252px;
+  }
 
   .letreiro {
     height: 40px;
@@ -653,7 +659,6 @@ video.visivel { visibility: visible; }
   }
   .fachada-estetica { --altura: 336px; }
   .fachada-barbearia { --altura: 320px; }
-  .fachada-app { --altura: 340px; }
 
   .rua-legenda {
     margin-top: 14px;
@@ -993,72 +998,6 @@ video.visivel { visibility: visible; }
   }
 }
 
-
-/* Reformula: as telas do app */
-.faixa-reformula {
-  --fundo: #3FCFA2;
-  --letra: #12294F;
-  --botao: #12294F;
-  --botao-letra: #FFFFFF;
-  --cor-aparelho: #0B1220;
-}
-.fila {
-  display: flex;
-  gap: 14px;
-  margin: 28px calc(-1 * var(--margem)) 0;       /* vai até as bordas da tela */
-  padding: 0 var(--margem);
-  overflow-x: auto;
-  overscroll-behavior-x: contain;
-  scroll-snap-type: x proximity;
-  scroll-padding-inline: var(--margem);
-  scrollbar-width: none;
-}
-.fila::-webkit-scrollbar { display: none; }
-.fila:focus-visible { outline-offset: -3px; }
-.fila .aparelho {
-  --aparelho: 206px;
-  --borda: 6px;
-  flex: none;
-  border-radius: 28px;
-  scroll-snap-align: start;
-}
-.faixa-reformula .acoes { margin-top: 28px; }
-
-@media (min-width: 768px) {
-  .fila .aparelho { --aparelho: 220px; }          /* os três cabem lado a lado */
-}
-@media (min-width: 1080px) {
-  .faixa-reformula { padding-block: 0; }
-  .faixa-reformula .largura {
-    display: grid;
-    grid-template: 1fr auto auto 1fr / 36.667% 57%;       /* em 1200 px: 440 px e 684 px */
-    justify-content: space-between;
-    min-height: 700px;
-  }
-  .faixa-reformula .faixa-texto { grid-area: 2 / 1; }
-  .faixa-reformula .acoes {
-    grid-area: 3 / 1;
-    margin-top: 24px;
-  }
-  .fila {
-    grid-area: 1 / 2 / -1 / 3;
-    justify-content: space-between;
-    margin: 0;
-    padding: 0;
-    overflow: visible;
-  }
-  .fila:focus-visible { outline-offset: 3px; }
-  .fila .aparelho {
-    --aparelho: 31.58%;
-    --borda: 7px;
-    align-self: start;
-    border-radius: 30px;
-  }
-  /* desencontrados */
-  .fila .aparelho:nth-child(1) { margin-top: 96px; }
-  .fila .aparelho:nth-child(2) { margin-top: 136px; }
-  .fila .aparelho:nth-child(3) { margin-top: 72px; }
-}
 
 
 /* ---------- 7. Na prancheta ---------- */
