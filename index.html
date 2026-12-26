@@ -1,276 +1,627 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="pt-BR">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Osmário | Sites para Negócios</title>
-<meta name="claude:search" content="Landing page de um desenvolvedor web de Aracaju que vende sites para estéticas automotivas e pequenos negócios. Explica por que ter um site além do Instagram, mostra um exemplo de orçamento que chega pronto no WhatsApp, o passo a passo de contratação e três pacotes com preços. Visual em azul-cobalto e amarelo, com tipografia larga de estilo automotivo.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,500..900&family=Figtree:wght@400;500;700&display=swap" rel="stylesheet">
-<style>
-:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0a0f2e);--ink:light-dark(#16181d,#eef0f8);--soft:light-dark(#5b606b,#a9afc6);--line:light-dark(#e3e5ea,#232a55);--cob:#1636c7;--cob2:light-dark(#eef1fd,#121a4a);--yel:#ffd400;--wa:#1fa855}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
-*{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Figtree,system-ui,sans-serif;overflow-x:clip}
-h1,h2,h3{font-family:Archivo,system-ui,sans-serif;font-stretch:118%;font-weight:850;line-height:1.05;margin:0;letter-spacing:-.01em}
-h2{font-size:clamp(30px,4.6vw,48px);max-width:20ch}
-p{margin:0}a{color:inherit}html{scroll-padding-top:72px;scroll-behavior:smooth}
-.w{max-width:1240px;margin:0 auto;padding:0 20px}
-.btn{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:0 22px;border-radius:999px;font-weight:700;text-decoration:none;border:2px solid transparent}
-.btn.wa{background:var(--wa);color:#fff}.btn.ghost{border-color:currentColor}
-.btn:focus-visible,button:focus-visible,summary:focus-visible,a:focus-visible{outline:3px solid var(--yel);outline-offset:3px}
-section{padding:88px 0}
-@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
-</style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <!-- Segurança: o navegador só aceita arquivos que estão neste site. -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self' data:; media-src 'self'; connect-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'none'">
+
+  <title>Criação de sites em Aracaju | OWS Osmário Web Solutions</title>
+  <meta name="description" content="Sites para confeitaria, pet shop, barbearia, estética automotiva e outros negócios de Aracaju, a partir de R$ 690. Você vê um rascunho grátis antes de pagar.">
+  <link rel="canonical" href="https://osmario2006.github.io/sites-para-negocios/">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta name="theme-color" content="#1636C7">
+  <meta name="format-detection" content="telephone=no">
+
+  <!-- O que aparece quando alguém manda o link no WhatsApp. -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:site_name" content="OWS | Osmário Web Solutions">
+  <meta property="og:title" content="Um site com a cara do seu negócio | OWS, Aracaju">
+  <meta property="og:description" content="Abra os sites no celular, veja os preços e peça um rascunho grátis com a sua marca.">
+  <meta property="og:url" content="https://osmario2006.github.io/sites-para-negocios/">
+  <meta property="og:image" content="https://osmario2006.github.io/sites-para-negocios/img/og-ows.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:alt" content="Rua com cinco fachadas, cada uma mostrando um site feito pela OWS, em Aracaju">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <link rel="preload" href="fontes/gabarito.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fontes/instrument-sans.woff2" as="font" type="font/woff2" crossorigin>
+
+  <!-- Mudou o CSS ou o JavaScript? Troque a data depois de "?v=" para o celular das pessoas baixar a versão nova. -->
+  <link rel="stylesheet" href="css/estilo.css?v=2026-12-26">
+  <script src="js/site.js?v=2026-12-26" defer></script>
+
+  <!-- Ficha da empresa para o Google. Mudou preço ou prazo na página? Mude aqui também. -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "ProfessionalService",
+        "@id": "https://osmario2006.github.io/sites-para-negocios/#ows",
+        "name": "OWS | Osmário Web Solutions",
+        "alternateName": "OWS",
+        "description": "Criação de sites para negócios de Aracaju e da Grande Aracaju: site de uma página, orçamento e agendamento pelo WhatsApp, loja com carrinho, sistema com painel e protótipo de app.",
+        "url": "https://osmario2006.github.io/sites-para-negocios/",
+        "image": "https://osmario2006.github.io/sites-para-negocios/img/og-ows.jpg",
+        "logo": "https://osmario2006.github.io/sites-para-negocios/img/logo-ows.png",
+        "telephone": "+55 79 98129-4983",
+        "priceRange": "R$ 690 a R$ 2.190",
+        "currenciesAccepted": "BRL",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Aracaju",
+          "addressRegion": "SE",
+          "addressCountry": "BR"
+        },
+        "areaServed": [
+          { "@type": "City", "name": "Aracaju" },
+          { "@type": "City", "name": "Nossa Senhora do Socorro" },
+          { "@type": "City", "name": "São Cristóvão" },
+          { "@type": "City", "name": "Barra dos Coqueiros" }
+        ],
+        "founder": { "@id": "https://osmario2006.github.io/sites-para-negocios/#osmario" },
+        "hasOfferCatalog": {
+          "@type": "OfferCatalog",
+          "name": "Pacotes de site",
+          "itemListElement": [
+            {
+              "@type": "Offer",
+              "name": "Vitrine",
+              "price": "690.00",
+              "priceCurrency": "BRL",
+              "description": "Site de uma página com serviços, fotos, avaliações do Google, mapa, horário e botão de WhatsApp. Entrega em 5 dias úteis. Manutenção de R$ 49 por mês, com o primeiro mês grátis.",
+              "itemOffered": { "@type": "Service", "name": "Criação de site, pacote Vitrine" }
+            },
+            {
+              "@type": "Offer",
+              "name": "Agenda Cheia",
+              "price": "1290.00",
+              "priceCurrency": "BRL",
+              "description": "Tudo do Vitrine, mais tabela de preços, orçamento que monta a mensagem no WhatsApp, antes e depois, Perfil da Empresa no Google configurado e relatório mensal. Entrega em 10 dias úteis. Manutenção de R$ 89 por mês, com o primeiro mês grátis.",
+              "itemOffered": { "@type": "Service", "name": "Criação de site, pacote Agenda Cheia" }
+            },
+            {
+              "@type": "Offer",
+              "name": "Premium",
+              "price": "2190.00",
+              "priceCurrency": "BRL",
+              "description": "Tudo do Agenda Cheia, mais páginas próprias para os serviços principais, agendamento com data e horário, atendimento em domicílio por bairro e sessão de fotos. Entrega em 15 dias úteis. Manutenção de R$ 149 por mês, com o primeiro mês grátis.",
+              "itemOffered": { "@type": "Service", "name": "Criação de site, pacote Premium" }
+            }
+          ]
+        }
+      },
+      {
+        "@type": "Person",
+        "@id": "https://osmario2006.github.io/sites-para-negocios/#osmario",
+        "name": "Osmário Silva Oliveira Filho",
+        "jobTitle": "Desenvolvedor web",
+        "worksFor": { "@id": "https://osmario2006.github.io/sites-para-negocios/#ows" }
+      }
+    ]
+  }
+  </script>
 </head>
+
+<!--
+  COMO ESTA PÁGINA FUNCIONA
+  - Todo o texto está aqui no HTML. Para mudar um texto, mude aqui.
+  - As cores, os tamanhos e as posições estão em css/estilo.css, na mesma ordem desta página.
+  - js/site.js cuida só de três coisas: os vídeos, a barra de baixo no celular e o montador de mensagem.
+  - class="so-leitor" é texto que não aparece na tela, só é lido por quem usa leitor de tela.
+  - R$&nbsp;690: o "&nbsp;" é um espaço que não deixa o R$ ficar numa linha e o número na outra.
+  - data-goatcounter-click é o nome do botão no contador de visitas (o contador ainda não foi instalado).
+-->
 <body>
+  <a class="pular" href="#conteudo">Pular para o conteúdo</a>
 
-<style>
-header{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
-header .w{display:flex;align-items:center;gap:20px;height:64px}
-.brand{font-family:Archivo;font-stretch:125%;font-weight:900;font-size:18px;text-decoration:none;white-space:nowrap}
-.brand span{color:var(--soft);font-weight:600;font-stretch:100%}
-header nav{display:flex;gap:22px;margin-left:auto;font-size:15px}
-header nav a{text-decoration:none;color:var(--soft)}header nav a:hover{color:var(--ink)}
-header .btn{min-height:40px;padding:0 16px;font-size:15px}
-@media(max-width:860px){header nav{display:none}header .btn{margin-left:auto}}
-@media(max-width:420px){.brand span{display:none}}
-</style>
-<header><div class="w">
-<a class="brand" href="#topo">Osmário <span>| Sites para Negócios</span></a>
-<nav><a href="#porque">Por que um site</a><a href="#como">Como funciona</a><a href="#pacotes">Pacotes</a><a href="#duvidas">Dúvidas</a></nav>
-<a class="btn wa" href="https://wa.me/557981294983?text=Ol%C3%A1%2C%20Osm%C3%A1rio!%20Vi%20sua%20p%C3%A1gina%20e%20quero%20saber%20mais%20sobre%20o%20site." target="_blank" rel="noopener">WhatsApp</a>
-</div></header>
+  <!-- ==================== CABEÇALHO ==================== -->
+  <header class="cabecalho">
+    <div class="largura">
+      <a class="logo" href="#topo">OWS<span class="so-leitor"> Osmário Web Solutions, ir para o começo</span></a>
+      <span class="logo-nome" aria-hidden="true">Osmário Web Solutions</span>
+      <nav>
+        <ul class="menu">
+          <li><a href="#trabalhos">Trabalhos</a></li>
+          <li class="so-computador"><a href="#porque">Por que ter um site</a></li>
+          <li class="so-computador"><a href="#como">Como funciona</a></li>
+          <li><a href="#pacotes">Preços</a></li>
+          <li><a href="#duvidas">Dúvidas</a></li>
+        </ul>
+      </nav>
+      <a class="botao zap botao-cabecalho" href="https://wa.me/557981294983?text=Ol%C3%A1%2C%20Osm%C3%A1rio%21%20Vim%20pelo%20site%20da%20OWS%20e%20quero%20conversar%20sobre%20um%20site." target="_blank" rel="noopener noreferrer" data-goatcounter-click="wa-cabecalho">Chamar no WhatsApp</a>
+    </div>
+  </header>
 
-<style>
-.hero{background:var(--cob);color:#fff;padding:72px 0 0;overflow:hidden}
-.hero .w{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:48px;align-items:end}
-.hero h1{font-size:clamp(36px,5.4vw,58px);max-width:15ch}
-.hero .lead{font-size:19px;margin:22px 0 30px;max-width:46ch;color:#dfe5ff}
-.hero .acts{display:flex;flex-wrap:wrap;gap:12px;padding-bottom:72px}
-.hero .ghost{color:#fff}
-.phone{justify-self:center;width:min(100%,360px);background:#0c0f1c;border-radius:40px 40px 0 0;padding:14px 14px 0;box-shadow:0 0 0 2px #2b46d8}
-.scr{background:#efeae2;border-radius:28px 28px 0 0;color:#16181d;overflow:hidden}
-.bar{background:#075e54;color:#fff;padding:14px 16px;font-size:14px;display:flex;align-items:center;gap:10px}
-.bar i{width:32px;height:32px;border-radius:50%;background:var(--yel);display:grid;place-items:center;font-style:normal;font-weight:800;color:#16181d}
-.form{padding:16px;display:grid;gap:12px;font-size:14px;background:#fff}
-.form b{display:block;margin-bottom:6px;font-size:13px;color:#5b606b;font-weight:600}
-.chips{display:flex;flex-wrap:wrap;gap:6px}
-.chips button{font:inherit;font-size:14px;min-height:36px;padding:0 12px;border-radius:999px;border:1.5px solid #d3d6de;background:#fff;color:#16181d;cursor:pointer}
-.chips button[aria-pressed=true]{background:var(--cob);border-color:var(--cob);color:#fff}
-.chat{padding:16px;min-height:150px}
-.bub{background:#d9fdd3;border-radius:12px 12px 2px 12px;padding:10px 12px;margin-left:auto;max-width:92%;font-size:14.5px;line-height:1.45;box-shadow:0 1px 0 rgba(0,0,0,.08)}
-.bub small{display:block;text-align:right;color:#667;font-size:11px;margin-top:4px}
-.note{font-size:13px;color:#c9d2ff;text-align:center;padding:12px 0 18px}
-@media(max-width:860px){.hero .w{grid-template-columns:1fr}.hero .acts{padding-bottom:8px}}
-</style>
-<section class="hero" id="topo"><div class="w">
-<div>
-<h1>Seu cliente pesquisa no Google antes de chegar ao seu box.</h1>
-<p class="lead">Eu crio sites para estéticas automotivas e pequenos negócios da Grande Aracaju. Seu trabalho aparece para quem procura, com preços por porte e um botão que entrega o pedido de orçamento pronto no seu WhatsApp.</p>
-<div class="acts">
-<a class="btn wa" href="https://wa.me/557981294983?text=Ol%C3%A1%2C%20Osm%C3%A1rio!%20Quero%20um%20rascunho%20gr%C3%A1tis%20do%20site%20do%20meu%20neg%C3%B3cio." target="_blank" rel="noopener">Pedir rascunho grátis</a>
-<a class="btn ghost" href="#pacotes">Ver pacotes e preços</a>
-</div>
-</div>
-<div>
-<div class="phone"><div class="scr">
-<div class="bar"><i>E</i><div><strong>Sua Estética</strong><br><span style="opacity:.8">orçamento pelo site</span></div></div>
-<div class="form">
-<div><b>Porte do carro</b><div class="chips" id="porte"></div></div>
-<div><b>Serviço</b><div class="chips" id="serv"></div></div>
-<div><b>Melhor dia</b><div class="chips" id="dia"></div></div>
-</div>
-<div class="chat"><div class="bub"><span id="msg"></span><small>agora ✓✓</small></div></div>
-</div></div>
-<p class="note">Toque nas opções: é assim que o pedido chega para você.</p>
-</div>
-</div></section>
+  <main id="conteudo" tabindex="-1">
 
-<style>
-.pain .w{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:56px}
-.pain ul{list-style:none;margin:0;padding:0;border-top:2px solid var(--ink)}
-.pain li{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:20px;padding:22px 0;border-bottom:1px solid var(--line)}
-.pain li strong{font-family:Archivo;font-stretch:110%;font-size:19px;line-height:1.2}
-.pain li span{color:var(--soft)}
-.pain .intro{color:var(--soft);margin-top:18px;max-width:38ch}
-@media(max-width:860px){.pain .w,.pain li{grid-template-columns:1fr;gap:8px}.pain .w{gap:28px}}
-</style>
-<section class="pain" id="porque"><div class="w">
-<div><h2>O serviço é bom. O que falta é ser encontrado.</h2><p class="intro">A maioria das estéticas de Aracaju tem nota alta no Google e vive de Instagram e WhatsApp. É aí que clientes se perdem.</p></div>
-<ul id="dores"></ul>
-</div></section>
+    <!-- ==================== TOPO: A RUA ==================== -->
+    <section class="topo" id="topo">
+      <div class="largura topo-texto">
+        <h1>Um site com a cara do seu negócio.</h1>
+        <div class="topo-convite">
+          <p>Sou o Osmário e faço sites em Aracaju, a partir de R$&nbsp;690. Você vê um rascunho com a sua marca antes de pagar.</p>
+          <a class="botao zap" href="https://wa.me/557981294983?text=Ol%C3%A1%2C%20Osm%C3%A1rio%21%20Vim%20pelo%20site%20da%20OWS%20e%20quero%20ver%20um%20rascunho%20gr%C3%A1tis%20do%20site%20do%20meu%20neg%C3%B3cio." target="_blank" rel="noopener noreferrer" data-goatcounter-click="wa-topo">Pedir rascunho grátis</a>
+        </div>
+      </div>
 
-<style>
-.stat{background:var(--yel);color:#16181d;padding:64px 0}
-.stat .w{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:40px}
-.stat .n{font-family:Archivo;font-stretch:125%;font-weight:900;font-size:clamp(64px,10vw,120px);line-height:.9}
-.stat p{font-size:19px;max-width:32ch;margin-top:12px}
-.stat .src{grid-column:1/-1;font-size:13px;opacity:.75}
-@media(max-width:700px){.stat .w{grid-template-columns:1fr}}
-</style>
-<section class="stat"><div class="w">
-<div><div class="n">96%</div><p>dos consumidores leem avaliações antes de escolher um estabelecimento físico.</p></div>
-<div><div class="n">9 em 10</div><p>descartam empresas com nota abaixo de 4 no Google. A sua nota boa merece estar em destaque.</p></div>
-<p class="src">Fonte: pesquisa Decisão Local 2025, Reclame Aqui e Harmo, com 1.591 entrevistados.</p>
-</div></section>
+      <!-- Cada <li> é uma fachada: o letreiro e a vitrine. O desenho de cada uma está no CSS, em "A RUA". -->
+      <ul class="rua">
+        <li>
+          <a class="fachada fachada-confeitaria" href="#valenca">
+            <span class="letreiro"><span>Confeitaria</span><span class="so-leitor">, ver o trabalho da Valença Delícias</span></span>
+            <span class="vitrine" data-video="video/valenca-celular.mp4"><img src="img/trabalhos/valenca-celular-390.webp" width="390" height="844" alt=""></span>
+          </a>
+        </li>
+        <li>
+          <a class="fachada fachada-petshop" href="#petshop">
+            <span class="letreiro"><span>Pet shop</span><span class="so-leitor">, ver o trabalho do pet shop</span></span>
+            <span class="vitrine"><img src="img/trabalhos/petshop-celular-390.webp" width="390" height="844" alt=""></span>
+          </a>
+        </li>
+        <li>
+          <a class="fachada fachada-estetica" href="#estetica">
+            <span class="letreiro"><span>Estética automotiva</span><span class="so-leitor">, ver o trabalho da estética automotiva</span></span>
+            <span class="vitrine"><img src="img/trabalhos/estetica-celular-390.webp" width="390" height="844" alt=""></span>
+          </a>
+        </li>
+        <li>
+          <a class="fachada fachada-barbearia" href="#barbearia">
+            <span class="letreiro"><span>Barbearia</span><span class="so-leitor">, ver o site modelo Navalha Norte</span></span>
+            <span class="vitrine"><img src="img/trabalhos/barbearia-celular-390.webp" width="390" height="844" loading="lazy" alt=""></span>
+          </a>
+        </li>
+        <li>
+          <a class="fachada fachada-app" href="#reformula">
+            <span class="letreiro"><span>Ideia de app</span><span class="so-leitor">, ver o protótipo Reformula</span></span>
+            <span class="vitrine"><img src="img/trabalhos/reformula-celular-390.webp" width="390" height="844" loading="lazy" alt=""></span>
+          </a>
+        </li>
+      </ul>
+      <p class="largura rua-legenda">Cada fachada desta rua é um trabalho meu. Escolha uma para ver.</p>
+    </section>
 
-<style>
-.cmp table{width:100%;border-collapse:collapse;margin-top:36px;font-size:16px}
-.cmp th,.cmp td{padding:16px 14px;text-align:left;border-bottom:1px solid var(--line);vertical-align:top}
-.cmp thead th{font-family:Archivo;font-stretch:115%;font-size:17px;border-bottom:2px solid var(--ink)}
-.cmp thead th:last-child{color:var(--cob)}
-:root[data-theme=dark] .cmp thead th:last-child{color:#8ea2ff}
-@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .cmp thead th:last-child{color:#8ea2ff}}
-.cmp td:first-child{font-weight:700;width:34%}
-.cmp td:last-child{background:var(--cob2)}
-.cmp .sub{color:var(--soft);max-width:60ch;margin-top:16px}
-@media(max-width:600px){.stack thead{display:none}.stack tr{display:grid;padding-block:12px;border-bottom:1px solid var(--line)}.stack td{display:block;border:0;padding:4px 0;width:auto!important}.stack td:first-child{font-size:17px}.stack td:not(:first-child)::before{content:attr(data-l) ": ";font-weight:700;color:var(--soft)}.stack td:last-child{padding:6px 10px;border-radius:8px}}
-</style>
-<section class="cmp"><div class="w">
-<h2>Instagram e site fazem trabalhos diferentes.</h2>
-<p class="sub">O site não substitui o Instagram. O Instagram mostra o dia a dia; o site é onde quem ainda não te conhece decide e chama.</p>
-<table class="stack"><thead><tr><th>O que o cliente precisa</th><th>Só Instagram</th><th>Com site</th></tr></thead><tbody id="cmp"></tbody></table>
-</div></section>
 
-<style>
-.case{background:var(--cob2)}
-.case .w{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px;align-items:center}
-.case p{color:var(--soft);margin:18px 0 26px;max-width:46ch}
-.case .btn{background:var(--ink);color:var(--bg)}
-.case ul{margin:0;padding-left:20px;display:grid;gap:10px}
-@media(max-width:860px){.case .w{grid-template-columns:1fr;gap:24px}}
-</style>
-<section class="case"><div class="w">
-<div><h2>Veja um site que já está no ar.</h2>
-<p>A RDS Estética, aqui de Aracaju, tem site feito por mim. Abra no celular e teste o botão de WhatsApp, do jeito que o cliente dela faz.</p>
-<a class="btn" href="https://rds-estetica-aracaju.lushvole2048.chatgpt.site" target="_blank" rel="noopener">Abrir o site da RDS Estética</a></div>
-<ul><li>Serviços explicados de forma clara, com fotos do trabalho.</li><li>Botão de WhatsApp sempre à vista.</li><li>Feito para abrir rápido no celular, onde está quase todo cliente.</li></ul>
-</div></section>
+    <section id="trabalhos">
+      <!-- ==================== ABERTURA DOS TRABALHOS ==================== -->
+      <div class="largura abertura">
+        <h2>Cinco trabalhos <span class="junto">para abrir e testar</span></h2>
+        <div>
+          <p>Três são de negócios reais de Aracaju, um é site modelo e um é protótipo de app. Em cada um está escrito o que ele é.</p>
+          <a class="link" href="#pacotes">Ir direto para os preços</a>
+        </div>
+      </div>
 
-<style>
-.how ol{list-style:none;margin:40px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;border-top:2px solid var(--ink)}
-.how li{padding:24px 24px 28px 0;border-bottom:1px solid var(--line);counter-increment:s}
-.how li::before{content:counter(s);display:grid;place-items:center;width:40px;height:40px;border-radius:50%;background:var(--cob);color:#fff;font-family:Archivo;font-weight:900;margin-bottom:14px}
-.how li strong{display:block;font-family:Archivo;font-stretch:110%;font-size:19px;line-height:1.2;margin-bottom:6px}
-.how li span{color:var(--soft);font-size:16px}
-.how .safe{margin-top:32px;padding:20px 24px;border-left:6px solid var(--yel);background:var(--cob2);max-width:72ch}
-@media(max-width:860px){.how ol{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:540px){.how ol{grid-template-columns:1fr}}
-</style>
-<section class="how" id="como"><div class="w">
-<h2>Você vê o site antes de pagar a maior parte.</h2>
-<ol id="passos"></ol>
-<p class="safe"><strong>O site é seu.</strong> O domínio .com.br fica registrado no seu nome desde o início. Se um dia cancelar a manutenção, você recebe todos os arquivos.</p>
-</div></section>
 
-<style>
-.plans{background:var(--cob);color:#fff}
-.plans h2{max-width:22ch}
-.plans .sub{color:#dfe5ff;margin-top:14px}
-.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-top:40px;align-items:stretch}
-.plan{background:#fff;color:#16181d;border-radius:20px;padding:28px;display:flex;flex-direction:column}
-.plan.top{outline:4px solid var(--yel)}
-.plan .tag{align-self:flex-start;background:var(--yel);font-weight:700;font-size:13px;padding:4px 10px;border-radius:999px;margin-bottom:12px}
-.plan h3{font-size:24px}
-.plan .for{color:#5b606b;font-size:15px;margin:6px 0 18px}
-.plan .price{font-family:Archivo;font-stretch:120%;font-weight:900;font-size:40px;line-height:1}
-.plan .mo{color:#5b606b;font-size:15px;margin:6px 0 18px}
-.plan ul{margin:0 0 24px;padding-left:18px;display:grid;gap:8px;font-size:15.5px;flex:1}
-.plan .btn{justify-content:center}
-@media(max-width:900px){.grid{grid-template-columns:1fr}}
-</style>
-<section class="plans" id="pacotes"><div class="w">
-<h2>Três pacotes, preço fechado.</h2>
-<p class="sub">Primeiro mês de manutenção grátis em todos. Parcelamento no cartão.</p>
-<div class="grid" id="planos"></div>
-</div></section>
+      <!-- ==================== VALENÇA DELÍCIAS ==================== -->
+      <!-- class="cena" é a imagem que vira vídeo. data-video é o arquivo e data-sobre completa o botão para o leitor de tela. -->
+      <article class="faixa faixa-valenca" id="valenca">
+        <div class="cena" data-video="video/valenca-tela.mp4" data-sobre="do site da Valença Delícias">
+          <div class="tela">
+            <img src="img/trabalhos/valenca-tela.webp" srcset="img/trabalhos/valenca-tela-800.webp 800w, img/trabalhos/valenca-tela.webp 1600w" sizes="(min-width: 600px) 100vw, 192vw" width="1600" height="1000" loading="lazy" alt="Site da Valença Delícias com um bolo de morango e chantili ocupando a tela inteira.">
+            <a class="cobre" href="https://osmario2006.github.io/valencadelicias/" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-hidden="true"></a>
+          </div>
+        </div>
+        <div class="largura">
+          <h3>Valença Delícias</h3>
+          <p class="situacao">Confeitaria. Negócio real de Aracaju.</p>
+          <p>Descendo a página, o bolo se desfaz: morango, cobertura, massa. Subindo, ele se monta de novo. No fim, o pedido de orçamento sai escrito para o WhatsApp.</p>
+          <div class="acoes">
+            <a class="botao zap" href="https://wa.me/557981294983?text=Ol%C3%A1%2C%20Osm%C3%A1rio%21%20Vi%20o%20site%20da%20Valen%C3%A7a%20Del%C3%ADcias%20e%20quero%20algo%20parecido%20para%20o%20meu%20neg%C3%B3cio." target="_blank" rel="noopener noreferrer" data-goatcounter-click="wa-valenca">Quero um parecido</a>
+            <a class="link" href="https://osmario2006.github.io/valencadelicias/" target="_blank" rel="noopener noreferrer">Abrir o site<span class="so-leitor"> da Valença Delícias, em outra aba</span></a>
+          </div>
+        </div>
+      </article>
 
-<style>
-.faq .w{max-width:860px}
-.faq details{border-bottom:1px solid var(--line)}
-.faq summary{cursor:pointer;list-style:none;padding:22px 40px 22px 0;font-family:Archivo;font-stretch:110%;font-weight:800;font-size:19px;position:relative}
-.faq summary::-webkit-details-marker{display:none}
-.faq summary::after{content:"+";position:absolute;right:4px;top:16px;font-size:28px;color:var(--cob)}
-.faq details[open] summary::after{content:"–"}
-.faq details p{padding:0 0 22px;color:var(--soft);max-width:64ch}
-.faq h2{margin-bottom:24px}
-</style>
-<section class="faq" id="duvidas"><div class="w">
-<h2>Dúvidas comuns</h2>
-<div id="faq"></div>
-</div></section>
 
-<style>
-.end{background:var(--ink);color:var(--bg);text-align:center}
-.end h2{margin:0 auto;max-width:18ch}
-.end p{margin:18px auto 28px;max-width:46ch;opacity:.8}
-footer{padding:28px 0;font-size:14px;color:var(--soft)}
-footer .w{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between}
-</style>
-<section class="end"><div class="w">
-<h2>Quer ver como ficaria o site do seu negócio?</h2>
-<p>Eu monto um rascunho com a sua marca, suas fotos e suas avaliações. Sem custo e sem compromisso.</p>
-<a class="btn wa" href="https://wa.me/557981294983?text=Ol%C3%A1%2C%20Osm%C3%A1rio!%20Quero%20um%20rascunho%20gr%C3%A1tis%20do%20site%20do%20meu%20neg%C3%B3cio." target="_blank" rel="noopener">Pedir rascunho grátis no WhatsApp</a>
-<p style="margin-top:14px;font-size:15px">WhatsApp: (79) 8129-4983</p>
-</div></section>
-<footer><div class="w"><span>Osmário Silva Oliveira Filho · Desenvolvedor web · Aracaju, SE</span><span>Atendimento em toda a Grande Aracaju</span></div></footer>
+      <!-- ==================== PET SHOP ==================== -->
+      <article class="faixa faixa-petshop" id="petshop">
+        <div class="largura">
+          <div class="faixa-texto">
+            <h3>Pet shop</h3>
+            <p class="situacao">Negócio real de Aracaju, mostrado sem nome e sem logo.</p>
+            <p>O cliente adiciona os produtos, vê o total, escolhe entrega ou retirada e manda o pedido pronto para o WhatsApp da loja. No painel, que não aparece na demonstração, o dono muda preço, foto e promoção sozinho. Loja com carrinho e painel é feita sob medida.</p>
+          </div>
+          <div class="pedido">
+            <div class="cena" data-video="video/petshop-celular.mp4" data-sobre="do site do pet shop">
+              <div class="tela aparelho">
+                <img src="img/trabalhos/petshop-celular.webp" srcset="img/trabalhos/petshop-celular-390.webp 390w, img/trabalhos/petshop-celular.webp 780w" sizes="280px" width="780" height="1688" loading="lazy" alt="Site de pedidos de um pet shop no celular, com busca, promoções e produtos em oferta.">
+                <a class="cobre" href="demos/petshop/" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-hidden="true"></a>
+              </div>
+            </div>
+            <div class="balao">
+              <p>Olá! Quero fazer um pedido pelo site:</p>
+              <p>• 1x Sachê Quatree Supreme Gatos – 85 g – R$&nbsp;2,99<br>
+              • 1x Colônia Sanol Dog – 120 mL (Fêmea) – R$&nbsp;12,99</p>
+              <p>Total parcial: R$&nbsp;15,98</p>
+              <p>Entrega: vou informar o endereço<br>
+              Pagamento: Pix</p>
+            </div>
+            <p class="letra-pequena">Pedido de exemplo, no formato em que ele chega na conversa da loja.</p>
+          </div>
+          <div class="acoes">
+            <a class="botao zap" href="https://wa.me/557981294983?text=Ol%C3%A1%2C%20Osm%C3%A1rio%21%20Vi%20o%20site%20do%20pet%20shop%20e%20quero%20algo%20parecido%20para%20o%20meu%20neg%C3%B3cio." target="_blank" rel="noopener noreferrer" data-goatcounter-click="wa-petshop">Quero um parecido</a>
+            <a class="link" href="demos/petshop/" target="_blank" rel="noopener noreferrer">Abrir a demonstração<span class="so-leitor"> do pet shop, em outra aba</span></a>
+          </div>
+        </div>
+      </article>
 
-<script>
-{
-const $=id=>document.getElementById(id);
-const opts={porte:['Hatch','Sedã','SUV','Picape'],serv:['Lavagem detalhada','Higienização interna','Polimento','Vitrificação'],dia:['Hoje','Amanhã','Sábado']};
-const pick={porte:'SUV',serv:'Vitrificação',dia:'Sábado'};
-const msg=()=>{$('msg').textContent=`Olá! Vim pelo site e quero um orçamento de ${pick.serv.toLowerCase()} para ${pick.porte==='Sedã'?'um sedã':pick.porte==='Picape'?'uma picape':'um '+pick.porte}. Prefiro ${pick.dia==='Sábado'?'no sábado':pick.dia.toLowerCase()}.`};
-for(const k in opts){
-  const el=$(k);
-  el.innerHTML=opts[k].map(o=>`<button type="button" aria-pressed="${o===pick[k]}">${o}</button>`).join('');
-  el.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;pick[k]=b.textContent;el.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));msg()});
-}
-msg();
 
-$('dores').innerHTML=[
-['"Quanto custa?" e o cliente some','Responder "depende do carro" faz o cliente ir perguntar em outro lugar.'],
-['Agenda presa no WhatsApp','Pedido em áudio, horário em conversa solta, um cliente marcando por cima do outro.'],
-['Trabalho bonito que some em 24 horas','Os stories vão embora, e quem chega pelo Google não acha nada organizado.'],
-['Vitrificação e PPF parecem caros','Sem explicação, o cliente não vê diferença entre cera e proteção de anos.']
-].map(([a,b])=>`<li><strong>${a}</strong><span>${b}</span></li>`).join('');
+      <!-- ==================== ESTÉTICA AUTOMOTIVA ==================== -->
+      <article class="faixa faixa-estetica" id="estetica">
+        <div class="faixa-texto">
+          <h3>Estética automotiva</h3>
+          <p class="situacao">Lavagem e detalhamento a domicílio. Negócio real de Aracaju, mostrado sem nome e sem logo.</p>
+          <p>A espuma cobre o carro conforme a página desce, e dá para arrastar a foto e comparar com o brilho. As três lavagens mostram o preço e o que cada uma inclui.</p>
+          <div class="acoes">
+            <a class="botao zap" href="https://wa.me/557981294983?text=Ol%C3%A1%2C%20Osm%C3%A1rio%21%20Vi%20o%20site%20da%20est%C3%A9tica%20automotiva%20e%20quero%20algo%20parecido%20para%20o%20meu%20neg%C3%B3cio." target="_blank" rel="noopener noreferrer" data-goatcounter-click="wa-estetica">Quero um parecido</a>
+            <a class="link" href="demos/estetica/" target="_blank" rel="noopener noreferrer">Abrir a demonstração<span class="so-leitor"> da estética automotiva, em outra aba</span></a>
+          </div>
+        </div>
+        <div class="cena" data-video="video/estetica-tela.mp4" data-sobre="do site da estética automotiva">
+          <div class="tela">
+            <img src="img/trabalhos/estetica-tela.webp" srcset="img/trabalhos/estetica-tela-800.webp 800w, img/trabalhos/estetica-tela.webp 1600w" sizes="(min-width: 1080px) 1200px, 100vw" width="1600" height="1000" loading="lazy" alt="Site de uma estética automotiva no computador, com um carro preto molhado e os botões Agendar serviço e Ver lavagens.">
+            <a class="cobre" href="demos/estetica/" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-hidden="true"></a>
+          </div>
+        </div>
+      </article>
 
-$('cmp').innerHTML=[
-['Achar você quando pesquisa no Google','Raramente aparece na busca','Aparece com seu nome, bairro e serviços'],
-['Saber o preço sem perguntar','Só no direct, um por um','Tabela por porte: hatch, sedã, SUV e picape'],
-['Pedir orçamento','Mensagem solta, sem detalhes','Pedido chega pronto no seu WhatsApp'],
-['Entender serviços caros','Legenda curta num post','Página explicando vitrificação, PPF e garantia'],
-['Confiar antes de ir','Precisa rolar o feed','Avaliações do Google e antes e depois juntos'],
-['Continuar no ar','Depende da conta e do algoritmo','Endereço próprio, no seu nome']
-].map(r=>`<tr>${r.map((c,i)=>`<td data-l="${['','Só Instagram','Com site'][i]}">${c}</td>`).join('')}</tr>`).join('');
 
-$('passos').innerHTML=[
-['Rascunho grátis','Monto uma primeira versão com a sua marca, fotos e avaliações. Você vê antes de decidir.'],
-['Contrato simples','Uma página com escopo, prazo, valores e meu nome e CPF, assinada pelos dois.'],
-['30% para começar','Pagamento por link, com opção de parcelar no cartão.'],
-['Ajustes no link de teste','Você acompanha o site num endereço de teste e pede as mudanças que quiser.'],
-['70% na aprovação','Só depois de aprovado e pago o site vai para o seu domínio.'],
-['Primeiro mês grátis','A manutenção começa no segundo mês, e você pode cancelar com 30 dias de aviso.']
-].map(([a,b])=>`<li><strong>${a}</strong><span>${b}</span></li>`).join('');
+      <!-- ==================== NAVALHA NORTE ==================== -->
+      <article class="faixa faixa-barbearia" id="barbearia">
+        <div class="largura">
+          <div class="faixa-texto">
+            <h3>Navalha Norte</h3>
+            <p class="situacao">Barbearia fictícia. É um site modelo: nomes, preços, horários e fotos são de exemplo.</p>
+            <p>O cliente escolhe o serviço, o barbeiro, o dia e o horário, e o pedido sai escrito para o WhatsApp. A mesma base serve para outra barbearia: troca a marca, os serviços e a equipe.</p>
+            <div class="acoes">
+              <a class="botao zap" href="https://wa.me/557981294983?text=Ol%C3%A1%2C%20Osm%C3%A1rio%21%20Vi%20o%20site%20modelo%20de%20barbearia%20e%20quero%20algo%20parecido%20para%20o%20meu%20neg%C3%B3cio." target="_blank" rel="noopener noreferrer" data-goatcounter-click="wa-barbearia">Quero um parecido</a>
+              <a class="link" href="https://osmario2006.github.io/barbearia-modelo/" target="_blank" rel="noopener noreferrer">Abrir o modelo<span class="so-leitor"> de site de barbearia, em outra aba</span></a>
+            </div>
+          </div>
+          <div class="cena" data-video="video/barbearia-celular.mp4" data-sobre="do site modelo Navalha Norte">
+            <div class="tela aparelho">
+              <img src="img/trabalhos/barbearia-celular.webp" srcset="img/trabalhos/barbearia-celular-390.webp 390w, img/trabalhos/barbearia-celular.webp 780w" sizes="320px" width="780" height="1688" loading="lazy" alt="Site modelo Navalha Norte no celular, com foto de uma cadeira de barbeiro e o botão Agendar meu horário.">
+              <a class="cobre" href="https://osmario2006.github.io/barbearia-modelo/" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-hidden="true"></a>
+            </div>
+          </div>
+          <!-- O segundo aparelho só aparece no computador. -->
+          <div class="tela aparelho segundo-aparelho so-computador">
+            <img src="img/trabalhos/barbearia-pedido.webp" width="540" height="1168" loading="lazy" alt="Fim do agendamento: barba com Felipe, terça-feira às 16h, pronto para enviar pelo WhatsApp.">
+            <a class="cobre" href="https://osmario2006.github.io/barbearia-modelo/" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-hidden="true"></a>
+          </div>
+        </div>
+      </article>
 
-const wa=t=>`https://wa.me/557981294983?text=${encodeURIComponent(`Olá, Osmário! Tenho interesse no pacote ${t}.`)}`;
-$('planos').innerHTML=[
-{n:'Vitrine',f:'Para quem ainda não tem site',p:'R$ 690',m:'R$ 49/mês de manutenção · entrega em 5 dias úteis',i:['Site de uma página, rápido no celular','Serviços, galeria com até 12 fotos e avaliações do Google','Mapa, horário e botão de WhatsApp com mensagem pronta','Domínio .com.br no seu nome, 1º ano incluso','Até 2 atualizações por mês']},
-{n:'Agenda Cheia',f:'O mais escolhido',p:'R$ 1.290',m:'R$ 89/mês de manutenção · entrega em 10 dias úteis',i:['Tudo do Vitrine','Tabela de preços por porte do carro','Orçamento rápido que monta a mensagem no WhatsApp','Galeria antes e depois de arrastar','Perfil do Google Meu Negócio otimizado','Relatório mensal de cliques no WhatsApp'],top:1},
-{n:'Premium Detail',f:'Para quem vende vitrificação, PPF e películas',p:'R$ 2.190',m:'R$ 149/mês de manutenção · entrega em 15 dias úteis',i:['Tudo do Agenda Cheia','Páginas de vitrificação, PPF e películas com perguntas frequentes','Agendamento com escolha de data e horário','Seção de atendimento a domicílio por bairro','Sessão de fotos do seu trabalho']}
-].map(x=>`<article class="plan${x.top?' top':''}">${x.top?'<span class="tag">Mais escolhido</span>':''}<h3>${x.n}</h3><p class="for">${x.f}</p><div class="price">${x.p}</div><p class="mo">${x.m}</p><ul>${x.i.map(i=>`<li>${i}</li>`).join('')}</ul><a class="btn wa" href="${wa(x.n)}" target="_blank" rel="noopener">Quero o ${x.n}</a></article>`).join('');
 
-$('faq').innerHTML=[
-['Já tenho Instagram. Preciso mesmo de site?','O Instagram mostra o dia a dia para quem já te segue. O site é o que aparece para quem pesquisa no Google e ainda não te conhece, com preços e orçamento pronto. E ele é seu: se a conta do Instagram cair, sua vitrine continua no ar.'],
-['E se eu não gostar do site?','Você vê um rascunho grátis antes de pagar qualquer coisa. Depois, tem até duas rodadas de ajustes no link de teste antes da aprovação.'],
-['Como sei que vou receber o site?','Assinamos um contrato com prazo e valores. Você paga 30% para começar e os outros 70% só quando aprovar o site pronto.'],
-['Não tenho tempo para cuidar disso.','Eu faço tudo. Pego as fotos do seu Instagram, você aprova pelo WhatsApp. Seu tempo total fica em torno de 20 minutos.'],
-['Meu cliente vem por indicação.','A pessoa indicada costuma pesquisar seu nome antes de vir. O site confirma a indicação, com trabalhos, avaliações e um jeito fácil de agendar.'],
-['O que a mensalidade cobre?','Manter o site no ar, atualizar fotos e preços, e suporte. Nos pacotes Agenda Cheia e Premium, você também recebe um relatório mensal de quantas pessoas clicaram para falar com você.']
-].map(([q,a])=>`<details><summary>${q}</summary><p>${a}</p></details>`).join('');
-}
-</script>
+      <!-- ==================== REFORMULA ==================== -->
+      <article class="faixa faixa-reformula" id="reformula">
+        <div class="largura">
+          <div class="faixa-texto">
+            <h3>Reformula</h3>
+            <p class="situacao">Protótipo de app. Projeto meu.</p>
+            <p>Um app de estudos: o aluno responde a questão e vê a correção, e o professor acompanha a turma. É um protótipo, para testar a ideia antes do app completo. A inteligência artificial nele ainda é simulada.</p>
+          </div>
+          <!-- No celular esta fila arrasta de lado. O tabindex deixa arrastar com as setas do teclado. -->
+          <div class="fila" role="group" aria-label="Telas do Reformula" tabindex="0">
+            <div class="tela aparelho"><img src="img/trabalhos/reformula-aluno.webp" width="540" height="1168" loading="lazy" alt="Tela do aluno, com as atividades do dia."></div>
+            <div class="tela aparelho"><img src="img/trabalhos/reformula-questao.webp" width="540" height="1168" loading="lazy" alt="Questão de matemática respondida, com a correção embaixo."></div>
+            <div class="tela aparelho"><img src="img/trabalhos/reformula-professor.webp" width="540" height="1168" loading="lazy" alt="Tela do professor, com os alunos que precisam de atenção."></div>
+          </div>
+          <div class="acoes">
+            <a class="botao zap" href="https://wa.me/557981294983?text=Ol%C3%A1%2C%20Osm%C3%A1rio%21%20Vi%20o%20prot%C3%B3tipo%20do%20Reformula%20e%20quero%20contar%20uma%20ideia%20de%20app." target="_blank" rel="noopener noreferrer" data-goatcounter-click="wa-reformula">Contar a minha ideia</a>
+            <a class="link" href="https://osmario2006.github.io/Reformula-/" target="_blank" rel="noopener noreferrer">Abrir o protótipo<span class="so-leitor"> do Reformula, em outra aba</span></a>
+          </div>
+        </div>
+      </article>
+    </section>
+
+
+    <!-- ==================== NA PRANCHETA ==================== -->
+    <section class="prancheta" id="prancheta">
+      <div class="largura">
+        <div>
+          <h2>Na prancheta</h2>
+          <p>Três projetos em estudo ou em andamento, ainda sem link para abrir.</p>
+        </div>
+        <ul class="projetos">
+          <li>
+            <h3>Pedido na mesa do bar</h3>
+            <p>O cliente encosta o celular na etiqueta da mesa ou lê o QR Code, vê o cardápio e faz o pedido. Pensado para funcionar por assinatura mensal.</p>
+          </li>
+          <li>
+            <h3>Casa Lume</h3>
+            <p>Loja virtual de casa e cozinha para Portugal, com painel de gestão. É uma demonstração: o pagamento ainda é simulado.</p>
+          </li>
+          <li>
+            <h3>Diário da turma</h3>
+            <p>Site para um grupo de estudantes de sistemas registrar o dia a dia do curso.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+
+    <!-- ==================== POR QUE TER UM SITE ==================== -->
+    <section class="porque" id="porque">
+      <div class="largura">
+        <div class="porque-texto">
+          <h2><span class="junto">Já tenho Instagram.</span> <span class="junto">Para que um site?</span></h2>
+          <p>O Instagram mostra o seu dia a dia para quem já segue você. O site junta num lugar só o que todo cliente pergunta: preço, serviço, horário e endereço. Um não substitui o outro.</p>
+        </div>
+
+        <div class="conversas">
+          <figure class="conversa">
+            <figcaption>No direct, aos poucos</figcaption>
+            <div class="papel">
+              <p class="balao">Oi, vocês fazem bolo?</p>
+              <p class="balao">É pra aniversário</p>
+              <p class="balao">Umas 20 pessoas</p>
+              <p class="balao">Tem sem lactose?</p>
+              <p class="balao">Quanto fica?</p>
+            </div>
+          </figure>
+          <figure class="conversa">
+            <figcaption>Pelo site, de uma vez</figcaption>
+            <div class="papel">
+              <p class="balao">Olá! Vim pelo site e gostaria de um orçamento.<br>
+              Ocasião: Aniversário<br>
+              Pessoas: 20<br>
+              Sabor ou tema: Morango<br>
+              Restrição alimentar: Sem lactose</p>
+            </div>
+          </figure>
+          <p class="letra-pequena">Conversas de exemplo. O pedido montado assim, como no site da Valença Delícias, entra a partir do pacote Agenda Cheia.</p>
+        </div>
+
+        <div class="motivos">
+          <div>
+            <h3>O endereço é seu</h3>
+            <p>O domínio fica registrado no seu nome. Se a sua conta no Instagram cair, o site continua no ar.</p>
+          </div>
+          <div>
+            <h3>Suas avaliações entram no site</h3>
+            <p>96% das pessoas leem avaliações antes de escolher uma loja física, e 9 em cada 10 descartam empresas com nota abaixo de 4 no Google. Por isso as suas avaliações do Google já entram no pacote Vitrine.</p>
+            <p class="letra-pequena">Fonte: pesquisa Decisão Local 2025, do Reclame Aqui e da Harmo, com 1.591 entrevistados. <a class="link-no-texto" href="https://mercadoeconsumo.com.br/26/03/2025/noticias-varejo/reclame-aqui-96-dos-consumidores-leem-avaliacoes-no-google-antes-de-comprar/" target="_blank" rel="noopener noreferrer">Ler a notícia no Mercado&amp;Consumo</a></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ==================== COMO FUNCIONA ==================== -->
+    <section class="como" id="como">
+      <div class="largura">
+        <h2><span class="junto">Como funciona,</span> <span class="junto">e quando você paga</span></h2>
+        <ol class="passos">
+          <li>
+            <p class="valor">R$&nbsp;0</p>
+            <h3>Rascunho</h3>
+            <p>Você me conta do negócio pelo WhatsApp e eu monto um rascunho com a sua marca.</p>
+          </li>
+          <li>
+            <p class="valor">R$&nbsp;0</p>
+            <h3>Contrato</h3>
+            <p>Gostou? A gente assina um contrato simples, com prazo e valor.</p>
+          </li>
+          <li>
+            <p class="valor valor-pago">30%</p>
+            <h3>Começo</h3>
+            <p>Com a entrada, eu começo o site. Dá para parcelar no cartão.</p>
+          </li>
+          <li>
+            <p class="valor">R$&nbsp;0</p>
+            <h3>Ajustes</h3>
+            <p>Você vê tudo num link de teste e pede mudanças, em até duas rodadas.</p>
+          </li>
+          <li>
+            <p class="valor valor-pago">70%</p>
+            <h3>Aprovação</h3>
+            <p>Você aprova, paga o restante, e só então o site vai para o seu domínio, registrado no seu nome.</p>
+          </li>
+          <li>
+            <p class="valor">R$&nbsp;0</p>
+            <h3>Primeiro mês</h3>
+            <p>A manutenção é grátis no primeiro mês. Depois vem a mensalidade do pacote. Para cancelar, avise com 30 dias.</p>
+          </li>
+        </ol>
+        <a class="botao zap" href="https://wa.me/557981294983?text=Ol%C3%A1%2C%20Osm%C3%A1rio%21%20Li%20como%20funciona%20e%20quero%20come%C3%A7ar%20pelo%20rascunho%20gr%C3%A1tis." target="_blank" rel="noopener noreferrer" data-goatcounter-click="wa-como">Pedir rascunho grátis</a>
+      </div>
+    </section>
+
+
+    <!-- ==================== QUANTO CUSTA ==================== -->
+    <section class="precos" id="pacotes">
+      <div class="largura">
+        <div class="precos-titulo">
+          <h2>Quanto custa</h2>
+          <p>Preço fechado por pacote. Todos têm o primeiro mês de manutenção grátis e parcelamento no cartão.</p>
+        </div>
+
+        <div class="pacotes">
+          <article class="pacote">
+            <h3>Vitrine</h3>
+            <p class="pacote-para">Para quem ainda não tem site.</p>
+            <p class="pacote-preco">R$&nbsp;690</p>
+            <p class="pacote-mes">+ R$&nbsp;49 por mês de manutenção</p>
+            <p class="pacote-prazo">Entrega em 5 dias úteis</p>
+            <div class="pacote-itens">
+              <ul>
+                <li>Site de uma página, rápido no celular</li>
+                <li>Serviços, galeria com até 12 fotos e avaliações do Google</li>
+                <li>Mapa, horário e botão de WhatsApp com mensagem pronta</li>
+                <li>Domínio .com.br no seu nome, com o primeiro ano incluso</li>
+                <li>Até 2 atualizações por mês</li>
+              </ul>
+            </div>
+            <a class="botao zap" href="https://wa.me/557981294983?text=Ol%C3%A1%2C%20Osm%C3%A1rio%21%20Tenho%20interesse%20no%20pacote%20Vitrine%2C%20de%20R%24%20690%20mais%20R%24%2049%20por%20m%C3%AAs." target="_blank" rel="noopener noreferrer" data-goatcounter-click="wa-vitrine">Quero o Vitrine</a>
+          </article>
+
+          <article class="pacote pacote-destaque">
+            <h3>Agenda Cheia</h3>
+            <p class="pacote-para">Recomendado para quem recebe pedido ou agendamento toda semana.</p>
+            <p class="pacote-preco">R$&nbsp;1.290</p>
+            <p class="pacote-mes">+ R$&nbsp;89 por mês de manutenção</p>
+            <p class="pacote-prazo">Entrega em 10 dias úteis</p>
+            <div class="pacote-itens">
+              <p>Tudo do Vitrine, mais:</p>
+              <ul>
+                <li>Tabela de serviços e preços por categoria</li>
+                <li>Orçamento rápido que monta a mensagem no WhatsApp</li>
+                <li>Galeria de antes e depois</li>
+                <li>Perfil da Empresa no Google configurado</li>
+                <li>Relatório mensal de cliques no WhatsApp</li>
+                <li>Atualizações de conteúdo sem limite</li>
+              </ul>
+            </div>
+            <a class="botao zap" href="https://wa.me/557981294983?text=Ol%C3%A1%2C%20Osm%C3%A1rio%21%20Tenho%20interesse%20no%20pacote%20Agenda%20Cheia%2C%20de%20R%24%201.290%20mais%20R%24%2089%20por%20m%C3%AAs." target="_blank" rel="noopener noreferrer" data-goatcounter-click="wa-agenda">Quero o Agenda Cheia</a>
+          </article>
+
+          <article class="pacote">
+            <h3>Premium</h3>
+            <p class="pacote-para">Para quem tem vários serviços e precisa explicar cada um.</p>
+            <p class="pacote-preco">R$&nbsp;2.190</p>
+            <p class="pacote-mes">+ R$&nbsp;149 por mês de manutenção</p>
+            <p class="pacote-prazo">Entrega em 15 dias úteis</p>
+            <div class="pacote-itens">
+              <p>Tudo do Agenda Cheia, mais:</p>
+              <ul>
+                <li>Páginas próprias para os serviços principais, com perguntas frequentes</li>
+                <li>Agendamento com escolha de data e horário</li>
+                <li>Atendimento em domicílio por bairro</li>
+                <li>Sessão de fotos do trabalho</li>
+              </ul>
+            </div>
+            <a class="botao zap" href="https://wa.me/557981294983?text=Ol%C3%A1%2C%20Osm%C3%A1rio%21%20Tenho%20interesse%20no%20pacote%20Premium%2C%20de%20R%24%202.190%20mais%20R%24%20149%20por%20m%C3%AAs." target="_blank" rel="noopener noreferrer" data-goatcounter-click="wa-premium">Quero o Premium</a>
+          </article>
+        </div>
+
+        <div class="sob-medida">
+          <h3>Precisa de mais que isso?</h3>
+          <p>Loja com carrinho, painel para você mudar os produtos, sistema e app são feitos sob medida, com orçamento à parte. Me conta a ideia que eu passo o valor.</p>
+          <a class="botao botao-preto zap" href="https://wa.me/557981294983?text=Ol%C3%A1%2C%20Osm%C3%A1rio%21%20Quero%20um%20or%C3%A7amento%20sob%20medida.%20A%20minha%20ideia%20%C3%A9%3A%20" target="_blank" rel="noopener noreferrer" data-goatcounter-click="wa-sobmedida">Pedir um orçamento</a>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ==================== DÚVIDAS ==================== -->
+    <section class="duvidas" id="duvidas">
+      <div class="largura">
+        <h2>Dúvidas <span class="junto">comuns</span></h2>
+        <!-- <details> abre e fecha sozinho, sem JavaScript. A palavra "open" deixa a primeira já aberta. -->
+        <div>
+          <details open>
+            <summary>E se eu não gostar do rascunho?</summary>
+            <p>Você não paga nada e a gente para por aí.</p>
+          </details>
+          <details>
+            <summary>Como sei que vou receber o site?</summary>
+            <p>A gente assina um contrato com prazo e valor. Você paga 30% para começar e os outros 70% só quando aprovar o site.</p>
+          </details>
+          <details>
+            <summary>O que eu preciso mandar para começar?</summary>
+            <p>O nome do negócio e o Instagram. Eu monto o rascunho com a sua marca e as suas fotos, e o resto a gente acerta pelo WhatsApp.</p>
+          </details>
+          <details>
+            <summary>O que a mensalidade paga?</summary>
+            <p>O site no ar, as atualizações e o suporte. No Vitrine são até 2 atualizações por mês. No Agenda Cheia e no Premium, as atualizações de conteúdo não têm limite. O primeiro mês é grátis, e para cancelar é só avisar com 30 dias.</p>
+          </details>
+          <details>
+            <summary>Dá para parcelar?</summary>
+            <p>Dá. O pagamento é por link e você pode parcelar no cartão.</p>
+          </details>
+          <details>
+            <summary>Você atende fora de Aracaju?</summary>
+            <p>Atendo a Grande Aracaju inteira: também Nossa Senhora do Socorro, São Cristóvão e Barra dos Coqueiros.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ==================== QUEM FAZ E CONTATO ==================== -->
+    <section class="contato" id="contato">
+      <div class="largura">
+        <div class="contato-texto">
+          <h2><span class="junto">A OWS sou eu,</span> Osmário</h2>
+          <p>Sou desenvolvedor web em Aracaju. Você fala direto com quem desenha e programa o seu site, do rascunho à manutenção. Também edito foto e vídeo, no Photoshop e no Premiere.</p>
+        </div>
+
+        <!--
+          MONTADOR DE MENSAGEM
+          O value de cada opção é o pedaço que entra na mensagem: "Tenho [value] e quero [value]."
+          O que está com "hidden" só aparece quando o JavaScript funciona. Sem ele, fica a mensagem pronta.
+        -->
+        <div class="painel">
+          <h3>Me conta do seu negócio</h3>
+          <p class="painel-dica" hidden>Toque nas opções e a mensagem se escreve sozinha.</p>
+          <fieldset hidden>
+            <legend>Eu tenho</legend>
+            <div class="opcoes">
+              <label class="opcao"><input type="radio" name="tenho" value="uma confeitaria"><span>Confeitaria</span></label>
+              <label class="opcao"><input type="radio" name="tenho" value="um pet shop"><span>Pet shop</span></label>
+              <label class="opcao"><input type="radio" name="tenho" value="uma barbearia"><span>Barbearia</span></label>
+              <label class="opcao"><input type="radio" name="tenho" value="uma estética automotiva"><span>Estética automotiva</span></label>
+              <label class="opcao"><input type="radio" name="tenho" value="uma loja de pneus e rodas"><span>Loja de rodas</span></label>
+              <label class="opcao"><input type="radio" name="tenho" value="um negócio"><span>Outro negócio</span></label>
+            </div>
+          </fieldset>
+          <fieldset hidden>
+            <legend>Eu quero</legend>
+            <div class="opcoes">
+              <label class="opcao"><input type="radio" name="quero" value="ver um rascunho grátis do site" checked><span>Um rascunho grátis</span></label>
+              <label class="opcao"><input type="radio" name="quero" value="um orçamento"><span>Um orçamento</span></label>
+              <label class="opcao"><input type="radio" name="quero" value="saber qual pacote serve para mim"><span>Ajuda com o pacote</span></label>
+              <label class="opcao"><input type="radio" name="quero" value="tirar uma dúvida"><span>Tirar uma dúvida</span></label>
+            </div>
+          </fieldset>
+          <div class="previa" aria-live="polite" aria-atomic="true">
+            <span class="so-leitor">Sua mensagem:</span>
+            <p id="mensagem">Olá, Osmário! Vim pelo site da OWS e quero ver um rascunho grátis do site.</p>
+          </div>
+          <div class="painel-fim">
+            <a class="botao zap" id="abrir-whatsapp" href="https://wa.me/557981294983?text=Ol%C3%A1%2C%20Osm%C3%A1rio%21%20Vim%20pelo%20site%20da%20OWS%20e%20quero%20ver%20um%20rascunho%20gr%C3%A1tis%20do%20site." target="_blank" rel="noopener noreferrer" data-goatcounter-click="wa-montador">Abrir no WhatsApp</a>
+            <p class="letra-pequena">Nada do que você escolhe aqui fica guardado. A mensagem só sai quando você tocar em enviar, no WhatsApp.</p>
+          </div>
+        </div>
+
+        <div class="contato-numero">
+          <p>Ou salve o número:</p>
+          <a href="https://wa.me/557981294983?text=Ol%C3%A1%2C%20Osm%C3%A1rio%21%20Vim%20pelo%20site%20da%20OWS." target="_blank" rel="noopener noreferrer" data-goatcounter-click="wa-numero">(79) 98129-4983</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+
+  <!-- ==================== RODAPÉ ==================== -->
+  <footer class="rodape">
+    <div class="largura">
+      <div>
+        <p class="logo">OWS</p>
+        <p>Osmário Web Solutions<br>
+        Sites e sistemas para negócios de Aracaju</p>
+      </div>
+      <div>
+        <p class="so-computador"><a href="https://wa.me/557981294983?text=Ol%C3%A1%2C%20Osm%C3%A1rio%21%20Vim%20pelo%20site%20da%20OWS." target="_blank" rel="noopener noreferrer" data-goatcounter-click="wa-numero">WhatsApp (79) 98129-4983</a></p>
+        <p><a href="privacidade.html">Privacidade</a></p>
+      </div>
+      <p class="letra-pequena">© 2026 OWS</p>
+    </div>
+  </footer>
+
+
+  <!-- ==================== BARRA DO CELULAR ==================== -->
+  <!-- Só aparece no celular, nas partes da página que não têm outro botão de WhatsApp na tela. -->
+  <div class="barra">
+    <a class="botao zap" href="https://wa.me/557981294983?text=Ol%C3%A1%2C%20Osm%C3%A1rio%21%20Vi%20o%20site%20da%20OWS%20e%20quero%20um%20rascunho%20gr%C3%A1tis%20para%20o%20meu%20neg%C3%B3cio." target="_blank" rel="noopener noreferrer" data-goatcounter-click="wa-barra">Pedir rascunho grátis</a>
+  </div>
 </body>
 </html>
